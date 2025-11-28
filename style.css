@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap');
+body{
+    background-color: black;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+
+#IMG1{
+    margin-top: 90px;
+    transform: scale(1.0);
+}
+#D1{
+    margin-left: 170px;
+    margin-top: 90px;
+       display: grid;
+   place-items: center;
+    
+}
+#I1{
+    display: inline-block;
+    padding: 8px;
+    height: 16px;
+    width: 120%;
+    background-color: black;
+    color: white;
+
+}
+#I2{
+    display: inline-block;
+    padding: 8px;
+    width: 120%;
+    height: 16px;
+    position: relative;
+    bottom: 9px;
+    background-color: black;
+    color: white;
+}
+
+#I3{
+    display: inline-block;
+    padding: 7px;
+    margin-top: 10px;
+    width: 131%;
+    border-radius: 8px;
+    background-color: #1E7CD6;
+    color: white;
+}
+
+#S1{
+    
+     font-size: xx-large;
+     font-family: "Playwrite CU", cursive;
+   font-style: inherit;
+   font-weight: bolder;
+   color: white;
+}
+#A1{
+    position: relative;
+    right: 70px;
+}
+#FFS{
+position: relative;
+left: 18px;
+  bottom: 22px;
+}
+#HV{
+    text-decoration: none;
+    color: gray;
+}
+#HV:hover{
+    text-decoration: underline;
+}
+#ULL{
+width: 80%;
+margin: auto;
+ /* word-spacing: 6px; */
+}
+#ULL>li{
+     display: inline-block;
+     font-size: small;
+   
+}
+li>a{
+    text-decoration: none;
+    color: gray;
+
+}
+li>a:hover{
+    text-decoration: underline;
+      color: gray;
+}
+#LPS{
+    width: 25%;
+    margin: auto;
+}
+#LPS>li{
+    display: inline-block;
+    color: gray;
+     font-size: small;
+}
+footer{
+    margin-top: 75px;
+}
+#VS{
+    background-color: black; 
+    border-style: none; 
+    color: gray;
+}
